@@ -2,14 +2,14 @@
 
 ## Опорные документы
 
-- **ADR-006** — Plugin API contract и SDK. Определяет базовый lifecycle и Connector ABC.
-- **D-5 §1.3** — Объём MVP: Ozon Seller API (заказы read, остатки push, цены push, статусы).
+- Контракт плагина — `ConnectorPlugin` из [`intelbit-floweon-sdk`](https://github.com/SvyatoslavMikhailov/intelbit-floweon-sdk): lifecycle, `read` / `write`.
+- Объём первой версии: Ozon Seller API (заказы read, остатки push, цены push, статусы).
 
 ## Модули
 
 | Модуль | Назначение | Статус |
 |---|---|---|
-| `connector.py` | Фасад OzonConnector (ADR-006) | Stub (фаза 4) |
+| `connector.py` | Фасад OzonConnector (контракт плагина SDK) | Stub (фаза 4) |
 | `auth.py` | Client-Id + Api-Key headers | Реализован |
 | `orders.py` | Заказы FBS/FBO | Stub (фаза 4) |
 | `stocks.py` | Остатки на складах | Stub (фаза 4) |
