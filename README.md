@@ -5,7 +5,7 @@
 ## Что умеет (v0.0.1 — скелет)
 
 - Typed Pydantic-модели Ozon-сущностей: Posting (FBS), Product, Stock, Price
-- Skeleton `OzonConnector` по контракту ADR-006 (Plugin API)
+- Skeleton `OzonConnector` по контракту плагина из `intelbit-floweon-sdk`
 - Заглушки Orders / Stocks / Prices / Webhooks — реализация в фазе 4 MVP
 
 ## Что будет в v0.1.0 (Q2 2027, MVP Фловеона)
