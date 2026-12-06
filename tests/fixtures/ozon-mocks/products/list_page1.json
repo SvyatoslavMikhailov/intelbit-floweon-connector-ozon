@@ -1,0 +1,708 @@
+{
+  "result": {
+    "items": [
+      {
+        "product_id": 1,
+        "offer_id": "EX-0001",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 2,
+        "offer_id": "EX-0002",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 3,
+        "offer_id": "EX-0003",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 4,
+        "offer_id": "EX-0004",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 5,
+        "offer_id": "EX-0005",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 6,
+        "offer_id": "EX-0006",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 7,
+        "offer_id": "EX-0007",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 8,
+        "offer_id": "EX-0008",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 9,
+        "offer_id": "EX-0009",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 10,
+        "offer_id": "EX-0010",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 11,
+        "offer_id": "EX-0011",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 12,
+        "offer_id": "EX-0012",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 13,
+        "offer_id": "EX-0013",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 14,
+        "offer_id": "EX-0014",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 15,
+        "offer_id": "EX-0015",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 16,
+        "offer_id": "EX-0016",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 17,
+        "offer_id": "EX-0017",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 18,
+        "offer_id": "EX-0018",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 19,
+        "offer_id": "EX-0019",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 20,
+        "offer_id": "EX-0020",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 21,
+        "offer_id": "EX-0021",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 22,
+        "offer_id": "EX-0022",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 23,
+        "offer_id": "EX-0023",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 24,
+        "offer_id": "EX-0024",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 25,
+        "offer_id": "EX-0025",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 26,
+        "offer_id": "EX-0026",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 27,
+        "offer_id": "EX-0027",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 28,
+        "offer_id": "EX-0028",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 29,
+        "offer_id": "EX-0029",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 30,
+        "offer_id": "EX-0030",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 31,
+        "offer_id": "EX-0031",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 32,
+        "offer_id": "EX-0032",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 33,
+        "offer_id": "EX-0033",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 34,
+        "offer_id": "EX-0034",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 35,
+        "offer_id": "EX-0035",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 36,
+        "offer_id": "EX-0036",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 37,
+        "offer_id": "EX-0037",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 38,
+        "offer_id": "EX-0038",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 39,
+        "offer_id": "EX-0039",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 40,
+        "offer_id": "EX-0040",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 41,
+        "offer_id": "EX-0041",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 42,
+        "offer_id": "EX-0042",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 43,
+        "offer_id": "EX-0043",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 44,
+        "offer_id": "EX-0044",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 45,
+        "offer_id": "EX-0045",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 46,
+        "offer_id": "EX-0046",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 47,
+        "offer_id": "EX-0047",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 48,
+        "offer_id": "EX-0048",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 49,
+        "offer_id": "EX-0049",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 50,
+        "offer_id": "EX-0050",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 51,
+        "offer_id": "EX-0051",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 52,
+        "offer_id": "EX-0052",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 53,
+        "offer_id": "EX-0053",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 54,
+        "offer_id": "EX-0054",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 55,
+        "offer_id": "EX-0055",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 56,
+        "offer_id": "EX-0056",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 57,
+        "offer_id": "EX-0057",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 58,
+        "offer_id": "EX-0058",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 59,
+        "offer_id": "EX-0059",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 60,
+        "offer_id": "EX-0060",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 61,
+        "offer_id": "EX-0061",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 62,
+        "offer_id": "EX-0062",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 63,
+        "offer_id": "EX-0063",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 64,
+        "offer_id": "EX-0064",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 65,
+        "offer_id": "EX-0065",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 66,
+        "offer_id": "EX-0066",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 67,
+        "offer_id": "EX-0067",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 68,
+        "offer_id": "EX-0068",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 69,
+        "offer_id": "EX-0069",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 70,
+        "offer_id": "EX-0070",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 71,
+        "offer_id": "EX-0071",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 72,
+        "offer_id": "EX-0072",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 73,
+        "offer_id": "EX-0073",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 74,
+        "offer_id": "EX-0074",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 75,
+        "offer_id": "EX-0075",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 76,
+        "offer_id": "EX-0076",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 77,
+        "offer_id": "EX-0077",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 78,
+        "offer_id": "EX-0078",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 79,
+        "offer_id": "EX-0079",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 80,
+        "offer_id": "EX-0080",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 81,
+        "offer_id": "EX-0081",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 82,
+        "offer_id": "EX-0082",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 83,
+        "offer_id": "EX-0083",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 84,
+        "offer_id": "EX-0084",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 85,
+        "offer_id": "EX-0085",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 86,
+        "offer_id": "EX-0086",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 87,
+        "offer_id": "EX-0087",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 88,
+        "offer_id": "EX-0088",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 89,
+        "offer_id": "EX-0089",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 90,
+        "offer_id": "EX-0090",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 91,
+        "offer_id": "EX-0091",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 92,
+        "offer_id": "EX-0092",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 93,
+        "offer_id": "EX-0093",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 94,
+        "offer_id": "EX-0094",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 95,
+        "offer_id": "EX-0095",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 96,
+        "offer_id": "EX-0096",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 97,
+        "offer_id": "EX-0097",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 98,
+        "offer_id": "EX-0098",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 99,
+        "offer_id": "EX-0099",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      },
+      {
+        "product_id": 100,
+        "offer_id": "EX-0100",
+        "has_fbs_stocks": true,
+        "has_fbo_stocks": false,
+        "archived": false
+      }
+    ],
+    "total": 150,
+    "last_id": "abc"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "result": [
+    {"product_id": 555001, "offer_id": "EX-001", "updated": true, "errors": []},
+    {"product_id": 555002, "offer_id": "EX-010", "updated": true, "errors": []}
+  ]
+}

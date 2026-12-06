@@ -1,0 +1,15 @@
+{
+  "result": {
+    "posting_number": "12345678-0001-1",
+    "order_id": 111001,
+    "order_number": "12345678-0001",
+    "status": "awaiting_packaging",
+    "in_process_at": "2026-05-28T10:00:00Z",
+    "warehouse_id": 22222,
+    "tracking_number": "TRK-0001",
+    "products": [
+      {"sku": 123456, "name": "Example Home подушка", "offer_id": "EX-001", "quantity": 2, "price": "1990.00", "currency_code": "RUB"},
+      {"sku": 123458, "name": "Example Home чехол", "offer_id": "EX-002", "quantity": 1, "price": "590.00", "currency_code": "RUB"}
+    ]
+  }
+}
